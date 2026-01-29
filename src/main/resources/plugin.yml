@@ -1,0 +1,46 @@
+name: NLs_VanilaTools
+version: '1.0-SNAPSHOT'
+main: me.NoizeLoser.nl_VanilaTools.NLs_VanilaTools
+api-version: '1.20'
+prefix: NL-
+authors: [NoizeLoser]
+
+commands:
+  status:
+    description: Set your player status (e.g. streaming, afk).
+    usage: /status <text>
+  inv:
+    description: View a player's inventory without stealing.
+    usage: /inv <player>
+    permission: vanilatools.admin.invsee
+  setrole:
+    description: Set a player's role (requires permissions plugin integration).
+    usage: /setrole <player> <role_text>
+    permission: vanilatools.admin.chattools
+  setnick:
+    description: Set a player's display name (supports HEX/MiniMessage).
+    usage: /setnick <player> <nickname_text>
+    permission: vanilatools.admin.chattools
+  adminmenu:
+    description: Opens the in-game admin configuration GUI.
+    usage: /adminmenu
+    permission: vanilatools.admin.menu
+  feature:
+    description: Manages features via command.
+    usage: /feature <name> <on|off>
+    permission: vanilatools.admin.featurecommand
+  waypoint:
+    description: Teleport between your active beacons using a GUI.
+    usage: /waypoint
+
+permissions:
+  vanilatools.admin.invsee:
+    description: Allows access to /inv command.
+    default: op
+  vanilatools.admin.chattools:
+    description: Allows access to role and nick commands.
+    default: op
+  vanilatools.admin.menu:
+    default: op
+  vanilatools.admin.featurecommand:
+    default: op
